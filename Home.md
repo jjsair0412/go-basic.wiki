@@ -1,1 +1,1 @@
-Welcome to the go-basic wiki!
+Welcome to the golang study wiki
